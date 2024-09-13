@@ -6,12 +6,13 @@ Open a new issue in the repository with a label `question`. The discussion shoul
 
 # Step 2: Prepare release branch
 
-1. Create a branch named `release/x.x.x`.
-2. On the newly created release branch, update the CHANGELOG.md by renaming the `Unreleased` section to `x.x.x`. 
-3. Update the links at the bottom of the CHANGELOG.md to reference the `x.x.x` tag. This tag will be created in a later step.
-4. Edit the version in pyproject.toml to be `x.x.x-rc1`
-5. Run `poetry update` to update the dependencies of the package and commit the lock file to the branch
-6. Ensure the github action https://github.com/nasa/python_cmr/actions/workflows/python-app.yml passes, may need to fix linting errors or ask for help with any failing tests.
+1. Pull the latest revision from the `develop` branch
+2. Create a branch named `release/x.x.x` from the `develop` branch.
+3. On the newly created release branch, update the CHANGELOG.md by renaming the `Unreleased` section to `x.x.x`. 
+4. Update the links at the bottom of the CHANGELOG.md to reference the `x.x.x` tag. This tag will be created in a later step.
+5. Edit the version in pyproject.toml to be `x.x.x-rc1`
+6. Run `poetry update` to update the dependencies of the package and commit the lock file to the branch
+7. Ensure the github action https://github.com/nasa/python_cmr/actions/workflows/python-app.yml passes, may need to fix linting errors or ask for help with any failing tests.
 
 # Step 3: Bump version on develop
 
